@@ -90,15 +90,15 @@ Japanese Distributions
 Secret Key
 (First Distribution)
 
-Wonder Card ID: 156
-Distributed to: Platinum
-    Start Date: September 28th, 2008
-      End Date: November 14th, 2008
-Member Card
-Wonder Card ID: 36
-Distributed to: Platinum 
-    Start Date: December 1st, 2008
-      End Date: January 15th, 2009
+`Wonder Card ID: 156`
+`Distributed to: Platinum`
+    `Start Date: September 28th, 2008`
+      `End Date: November 14th, 2008`
+`Member Card`
+`Wonder Card ID: 36`
+`Distributed to: Platinum `
+    `Start Date: December 1st, 2008`
+      `End Date: January 15th, 2009`
 Secret Key
 (Second Distribution)
 
